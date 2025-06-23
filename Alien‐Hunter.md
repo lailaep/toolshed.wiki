@@ -15,10 +15,15 @@ Downloaded the alien_hunter.tar.gz file and moved it into the directory.
   
 Extracted the file:  
 `tar -xzf alien_hunter.tar.gz`  
-This created the directory `alien_hunter-1.7` containing all Alien_Hunter files.  
+  
+This created the directory `/Users/Snacks/software/Alien_hunter/alien_hunter-1.7` containing all Alien_Hunter files.  
+  
+To view the main page of Alien_Hunter (options, etc.), run the following while in the `alien_hunter-1.7` directory: `./alien_hunter`  
   
 ### Execution
-Moved to the appropriate directory: `cd /Users/Snacks/software/Alien_hunter/alien_hunter-1.7`  
+Moved to the appropriate directory:  
+`cd /Users/Snacks/software/Alien_hunter/alien_hunter-1.7`  
+  
 Started a run using my lpD04 genomic fasta file:  
 `./alien_hunter /Users/Snacks/software/Alien_hunter/lpD04_assembly_simpleheader.fasta lpD04.alien`  
   
