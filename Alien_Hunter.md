@@ -28,3 +28,6 @@ Started a run using my lpD04 genomic fasta file:
 `./alien_hunter /Users/Snacks/software/Alien_hunter/lpD04_assembly_simpleheader.fasta lpD04.alien`  
   
 Ran successfully, took about 3 minutes to complete.
+
+### Interpretation (draft)
+A higher threshold score indicates a higher deviation from the rest of the sequence, and thus a greater probability that the region/sequence was acquired via HGT.
