@@ -21,3 +21,4 @@ Current database is stored at `/Users/Snacks/Grad_School/Moran_Lab/Projects/Orba
 ---> ERROR: `AttributeError: module 'pulp' has no attribute 'list_solvers'. Did you mean: 'listSolvers'?` this is likely due to pulp having been updated; it was 2.8.0 in my current environment, so I ran `pip uninstall pulp` and then `pip install pulp==2.7.0` as suggested [here](https://github.com/zreitz/multismash/issues/15#issuecomment-1961828023); seems to have resolved the error!  
 4. Ran `anvi-run-workflow -w contigs \
                   -c config-contigs.json`  
+Run finished successfully.
