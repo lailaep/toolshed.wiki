@@ -1,4 +1,40 @@
-## 071625: Current anvi'o conda environment is `anvi'o-8.0`  
+##091225: Current anvi'o conda environment is `anvi'o-8.0` run via ROSETTA
+### Path to conda environment:
+`/Users/Snacks/miniconda3_rosetta/envs/anvio-8.0`
+
+### Resources I have set up:  
+[anvi-setup-scg-taxonomy](https://anvio.org/help/main/programs/anvi-setup-scg-taxonomy)  
+[anvi-setup-ncbi-cogs](https://anvio.org/help/main/programs/anvi-setup-ncbi-cogs)  
+
+### To set up:
+[anvi-setup-kegg-data](https://anvio.org/help/main/programs/anvi-setup-kegg-data), which interacts with [anvi-estimate-metabolism](https://anvio.org/help/main/programs/anvi-estimate-metabolism) and [anvi-reaction-network](https://anvio.org/help/main/programs/anvi-reaction-network)  **NOTE: Takes a long time to download**
+[anvi-setup-cazymes](https://anvio.org/help/main/programs/anvi-setup-cazymes)  
+
+### I want to set up a new database.  
+Workflow: [The anvi'o contigs workflow](https://anvio.org/help/main/workflows/contigs)  
+Current database is stored at `/Users/Snacks/Grad_School/Moran_Lab/Projects/Orbaceae/whole_genome_sequencing/Anvio/anvio_assemblies`  (CAN I USE THIS OR SHOULD I GO FROM SCRATCH...)
+
+## Here is the correct way to initialize the correct bash/conda version:
+1. Open Terminal; default should be zsh but we want bash
+2. Run:
+`bash`
+3. Run:
+`source ~/miniconda3_rosetta/bin/activate`
+4. Run:
+`conda init bash`
+`bash-3.2$ which conda # check path`  
+# output should be /Users/Snacks/miniconda3_rosetta/bin/conda`
+5. Run:
+`bash` again (may be redundant--just the way I ended up doing things while troubleshooting)
+6. Run:
+`export PATH=~/miniconda3_rosetta/bin:$PATH` 
+7. Run: `conda activate anvio-8.0
+which conda #should now point to /Users/Snacks/miniconda3_rosetta/bin/conda
+which python which python should point to #/Users/Snacks/miniconda3_rosetta/envs/anvio-8.0/bin/python`
+8. Should be good to go...
+***
+
+## 071625: Older anvi'o conda environment was `anvi'o-8.0`  [deleted; ARM/osx-64 issues]
 
 `anvi-self-test --suite mini` worked OK  
 `anvi-self-test --suite pangenomics` worked OK  
