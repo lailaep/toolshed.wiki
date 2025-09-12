@@ -22,8 +22,7 @@ Current database is stored at `/Users/Snacks/Grad_School/Moran_Lab/Projects/Orba
 `source ~/miniconda3_rosetta/bin/activate`
 4. Run:
 `conda init bash`
-`bash-3.2$ which conda # check path`  
-# output should be /Users/Snacks/miniconda3_rosetta/bin/conda`
+`bash-3.2$ which conda # check path # output should be /Users/Snacks/miniconda3_rosetta/bin/conda`
 5. Run:
 `bash` again (may be redundant--just the way I ended up doing things while troubleshooting)
 6. Run:
