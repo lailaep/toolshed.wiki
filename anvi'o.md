@@ -3,12 +3,22 @@
 `/Users/Snacks/miniconda3_rosetta/envs/anvio-8.0`
 
 ### Resources I have set up:  
-[anvi-setup-scg-taxonomy](https://anvio.org/help/main/programs/anvi-setup-scg-taxonomy)  
-[anvi-setup-ncbi-cogs](https://anvio.org/help/main/programs/anvi-setup-ncbi-cogs)  
+* [anvi-setup-scg-taxonomy](https://anvio.org/help/main/programs/anvi-setup-scg-taxonomy)  
+* [anvi-setup-ncbi-cogs](https://anvio.org/help/main/programs/anvi-setup-ncbi-cogs)  
+* [anvi-setup-kegg-data](https://anvio.org/help/main/programs/anvi-setup-kegg-data), which interacts with [anvi-estimate-metabolism](https://anvio.org/help/main/programs/anvi-estimate-metabolism) and [anvi-reaction-network](https://anvio.org/help/main/programs/anvi-reaction-network)  **Took about an hour to finish**
+* [anvi-setup-cazymes](https://anvio.org/help/main/programs/anvi-setup-cazymes) 
 
-### To set up:
-[anvi-setup-kegg-data](https://anvio.org/help/main/programs/anvi-setup-kegg-data), which interacts with [anvi-estimate-metabolism](https://anvio.org/help/main/programs/anvi-estimate-metabolism) and [anvi-reaction-network](https://anvio.org/help/main/programs/anvi-reaction-network)  **NOTE: Takes a long time to download**
-[anvi-setup-cazymes](https://anvio.org/help/main/programs/anvi-setup-cazymes)  
+### Need to run:
+* anvi-setup-interacdome  
+* anvi-setup-modelseed-database
+* [anvi-setup-pdb-database](https://anvio.org/help/main/programs/anvi-setup-pdb-database)
+* [anvi-setup-pfams](https://anvio.org/help/main/programs/anvi-setup-pfams)
+* [anvi-setup-trna-taxonomy](https://anvio.org/help/main/programs/anvi-setup-trna-taxonomy)
+* 
+
+### Look into?
+* [anvi-setup-user-modules](https://anvio.org/help/main/programs/anvi-setup-user-modules)
+ 
 
 ### I want to set up a new database.  
 Workflow: [The anvi'o contigs workflow](https://anvio.org/help/main/workflows/contigs)  
