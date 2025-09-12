@@ -1,4 +1,4 @@
-##091225: Current anvi'o conda environment is `anvi'o-8.0` run via ROSETTA
+## 091225: Current anvi'o conda environment is `anvi'o-8.0` run via ROSETTA
 ### Path to conda environment:
 `/Users/Snacks/miniconda3_rosetta/envs/anvio-8.0`
 
