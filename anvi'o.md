@@ -31,7 +31,11 @@ Current database is stored at `/Users/Snacks/Grad_School/Moran_Lab/Projects/Orba
 `pip uninstall pulp`, then `pip install pulp==2.7.0`
 6. Ran `anvi-run-workflow -w contigs \
                   -c config-contigs-default.json \
-                  --save-workflow-graph`
+                  --save-workflow-graph` OK
+7. Ran `anvi-run-workflow -w contigs \
+                  -c config-contigs-default.json`  
+**Ran into a few issues here with non-ACGTN letters and other things detected in some contigs, had to do some manual reformatting... bleh
+8.
 
 ## Here is the correct way to initialize the correct bash/conda version:
 1. Open Terminal; default should be zsh but we want bash
