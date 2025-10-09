@@ -59,11 +59,7 @@ Current database is stored at `/Users/Snacks/Grad_School/Moran_Lab/Projects/Orba
 1. Ran `anvi-run-workflow -w contigs \
                   --get-default-config config-contigs-default.json`
 2. Made .txt file containing name and path columns directing to each assembly stored in anvio_assemblies using custom script make_fasta_path_file.py  
-3. Need to reformat the fasta files because they have funky stuff sometimes:
-`anvi-script-reformat-fasta *.f* \`
-                           `-o [contigs-fasta](https://anvio.org/help/main/artifacts/contigs-fasta) \`
-                           `--simplify-names \`
-                           `--report-file [contig-rename-report-txt](https://anvio.org/help/main/artifacts/contig-rename-report-txt)`
+3. Need to reformat the fasta files because they have funky stuff sometimes, so wrote custom bash script using `[anvi-script-reformat-fasta](https://anvio.org/help/main/programs/anvi-script-reformat-fasta/)`
 
 
 
