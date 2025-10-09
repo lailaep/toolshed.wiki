@@ -21,7 +21,17 @@
 
 ### I want to set up a new database.  
 Workflow: [The anvi'o contigs workflow](https://anvio.org/help/main/workflows/contigs)  
-Current database is stored at `/Users/Snacks/Grad_School/Moran_Lab/Projects/Orbaceae/whole_genome_sequencing/Anvio/anvio_assemblies`  (CAN I USE THIS OR SHOULD I GO FROM SCRATCH...)
+Current database is stored at `/Users/Snacks/Grad_School/Moran_Lab/Projects/Orbaceae/Anvio`  
+1. Ran `anvi-run-workflow -w contigs \
+                  --get-default-config config-contigs-default.json`
+2. Made .txt file containing name and path columns directing to each assembly stored in anvio_assemblies using custom script make_fasta_path_file.py  
+3. Need to reformat the fasta files because they have funky stuff sometimes, so wrote custom bash script using `[anvi-script-reformat-fasta](https://anvio.org/help/main/programs/anvi-script-reformat-fasta/)` called reformat_fastas.sh (see files) and ran it by running ./reformat_fastas.sh
+4. Ok i had to do a lot of reformatting manually... I have a new script make_fasta_path_file_clean.py that should fix the problems
+5. I had to fix the version of pulp, otherwise it throws an error:  
+`pip uninstall pulp`, then `pip install pulp==2.7.0`
+6. Ran `anvi-run-workflow -w contigs \
+                  -c config-contigs-default.json \
+                  --save-workflow-graph`
 
 ## Here is the correct way to initialize the correct bash/conda version:
 1. Open Terminal; default should be zsh but we want bash
