@@ -40,20 +40,13 @@ Current database is stored at `/Users/Snacks/Grad_School/Moran_Lab/Projects/Orba
 ## Here is the correct way to initialize the correct bash/conda version:
 1. Open Terminal; default should be zsh but we want bash
 2. Run:
-`bash`
-3. Run:
-`source ~/miniconda3_rosetta/bin/activate`
+`exec bash`
+3. Check:
+`type conda` <- should return something starting with `conda is a function`  
 4. Run:
-`conda init bash`
-`bash-3.2$ which conda # check path # output should be /Users/Snacks/miniconda3_rosetta/bin/conda`
-5. Run:
-`bash` again (may be redundant--just the way I ended up doing things while troubleshooting)
-6. Run:
-`export PATH=~/miniconda3_rosetta/bin:$PATH` 
-7. Run: `conda activate anvio-8.0
-which conda #should now point to /Users/Snacks/miniconda3_rosetta/bin/conda
-which python which python should point to #/Users/Snacks/miniconda3_rosetta/envs/anvio-8.0/bin/python`
-8. Should be good to go...
+`conda activate anvio-8.0`  
+**Note:** If type conda does not say “conda is a function”, run:  
+`source ~/miniconda3_rosetta/etc/profile.d/conda.sh`
 ***
 
 ## 071625: Older anvi'o conda environment was `anvi'o-8.0`  [deleted; ARM/osx-64 issues]
