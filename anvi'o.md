@@ -8,11 +8,9 @@
 * [anvi-setup-kegg-data](https://anvio.org/help/main/programs/anvi-setup-kegg-data), which interacts with [anvi-estimate-metabolism](https://anvio.org/help/main/programs/anvi-estimate-metabolism) and [anvi-reaction-network](https://anvio.org/help/main/programs/anvi-reaction-network)  **Took about an hour to finish**
 * [anvi-setup-cazymes](https://anvio.org/help/main/programs/anvi-setup-cazymes) 
 * [anvi-setup-pfams](https://anvio.org/help/main/programs/anvi-setup-pfams)
-
-### Need to run:
+* [anvi-setup-pdb-database](https://anvio.org/help/main/programs/anvi-setup-pdb-database) *THIS TAKES LIKE 15 HOURS*
 * anvi-setup-interacdome  
 * anvi-setup-modelseed-database
-* [anvi-setup-pdb-database](https://anvio.org/help/main/programs/anvi-setup-pdb-database) *THIS TAKES LIKE 15 HOURS*
 * [anvi-setup-trna-taxonomy](https://anvio.org/help/main/programs/anvi-setup-trna-taxonomy)
 
 ### Look into?
