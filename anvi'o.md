@@ -1,3 +1,50 @@
+## Here is the correct way to initialize the correct bash/conda version:
+1. Open Terminal; default should be zsh but we want bash
+2. Run:
+`exec bash`
+3. Check:
+`type conda` <- should return something starting with `conda is a function`  
+4. Run:
+`conda activate anvio-8.0`  
+**Note:** If type conda does not say “conda is a function”, run:  
+`source ~/miniconda3_rosetta/etc/profile.d/conda.sh`
+***
+
+## 012326: Pangenomics attempt
+
+First attempt at running `anvi-self-test suite pangenomics` failed...  
+Error log:
+`# DATE: 23 Jan 26 13:41:41 # CMD LINE: average_nucleotide_identity.py --outdir output --indir /var/folders/x7/z2_j9pkw8xjgv50059bjqc000000gp/T/tmpqcghhjdz --method ANIb --workers 1 Traceback (most recent call last): File "/Users/Snacks/miniconda3_rosetta/envs/anvio-8.0/bin/average_nucleotide_identity.py", line 168, in <module> from pyani import ( File "/Users/Snacks/miniconda3_rosetta/envs/anvio-8.0/lib/python3.10/site-packages/pyani/pyani_graphics.py", line 70, in <module> plt.register_cmap(cmap=pyani_config.CMAP_SPBND_BURD) AttributeError: module 'matplotlib.pyplot' has no attribute 'register_cmap' /private/var/folders/x7/z2_j9pkw8xjgv50059bjqc000000gp/T/tmpzs4dpefk/ANI_LOG.txt (END)`  
+
+ChatGPT suggested downgrading matplotlib to 3.7.3...
+
+`(anvio-8.0) bash-3.2$ conda install -c conda-forge matplotlib=3.7.3` (ran OK)  
+
+Going to create a .yml to preserve current state...  
+
+`conda env export > anvio-8.0.012326.lock.yml`
+
+### making a `genomes-storage.db` for pangenomics
+[Link to instructions](https://merenlab.org/2016/11/08/pangenomics-v2/#generating-an-anvio-genomes-storage)   
+Making an `external-genomes.txt` file (ran in dir with .db files made previously)
+
+`echo -e "name\tcontigs_db_path" > external-genomes.txt`
+
+`for db in *.db; do`
+    `name=$(basename "$db" .db)`
+    `path=$(realpath "$db")`
+    `echo -e "${name}\t${path}" >> external-genomes.txt`
+`done`  
+
+Now making the db:
+
+`anvi-gen-genomes-storage -e external-genomes.txt -o storage-GENOMES.db`  
+
+Now running
+`anvi-pan-genome -g storage-GENOMES.db -n orbaceae_pan_012326`
+
+*NOTE: I should add a layer-additional-data.txt file containing host clade and whatever else I want to categorize these genomes with*
+
 ## 091225: Current anvi'o conda environment is `anvi'o-8.0` run via ROSETTA
 ### Path to conda environment:
 `/Users/Snacks/miniconda3_rosetta/envs/anvio-8.0`
@@ -35,17 +82,7 @@ Current database is stored at `/Users/Snacks/Grad_School/Moran_Lab/Projects/Orba
 **Ran into a few issues here with non-ACGTN letters and other things detected in some contigs, had to do some manual reformatting... bleh
 8.
 
-## Here is the correct way to initialize the correct bash/conda version:
-1. Open Terminal; default should be zsh but we want bash
-2. Run:
-`exec bash`
-3. Check:
-`type conda` <- should return something starting with `conda is a function`  
-4. Run:
-`conda activate anvio-8.0`  
-**Note:** If type conda does not say “conda is a function”, run:  
-`source ~/miniconda3_rosetta/etc/profile.d/conda.sh`
-***
+
 
 ## 071625: Older anvi'o conda environment was `anvi'o-8.0`  [deleted; ARM/osx-64 issues]
 
