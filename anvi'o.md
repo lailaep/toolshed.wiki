@@ -12,6 +12,8 @@
 `cd /Users/Snacks/Grad_School/Moran_Lab/Projects/Orbaceae/Anvio`
 
 ***
+### To do:
+1. Add a layer-additional-data.txt file containing host clade and whatever else I want to categorize these genomes with
 
 ## 012326: Pangenomics attempt
 
