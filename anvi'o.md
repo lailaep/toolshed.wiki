@@ -8,6 +8,9 @@
 `conda activate anvio-8.0`  
 **Note:** If type conda does not say “conda is a function”, run:  
 `source ~/miniconda3_rosetta/etc/profile.d/conda.sh`
+5. Navigate to working directory:
+`cd /Users/Snacks/Grad_School/Moran_Lab/Projects/Orbaceae/Anvio`
+
 ***
 
 ## 012326: Pangenomics attempt
