@@ -12,8 +12,6 @@
 `cd /Users/Snacks/Grad_School/Moran_Lab/Projects/Orbaceae/Anvio`
 
 ***
-### To do:
-1. Add a layer-additional-data.txt file containing host clade and whatever else I want to categorize these genomes with
 
 ## 012326: Pangenomics attempt
 
@@ -46,10 +44,11 @@ Now making the db:
 `anvi-gen-genomes-storage -e external-genomes.txt -o storage-GENOMES.db`  
 
 Now running
-`anvi-pan-genome -g storage-GENOMES.db -n orbaceae_pan_012326`
+`anvi-pan-genome -g storage-GENOMES.db -n orbaceae_pan_blastp_012626 --use-ncbi-blast --num-threads 5`  
 
-*NOTE: I should add a layer-additional-data.txt file containing host clade and whatever else I want to categorize these genomes with*
-
+Adding information related to the type of host each strain was isolated from:  
+`anvi-import-misc-data ../host-groups.txt -p orbaceae_pan_blastp_012626-PAN.db --target-data-table layers`  
+-----
 ## 091225: Current anvi'o conda environment is `anvi'o-8.0` run via ROSETTA
 ### Path to conda environment:
 `/Users/Snacks/miniconda3_rosetta/envs/anvio-8.0`
