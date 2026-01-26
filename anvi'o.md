@@ -48,7 +48,8 @@ Now running
 
 Adding information related to the type of host each strain was isolated from:  
 `anvi-import-misc-data ../host-groups.txt -p orbaceae_pan_blastp_012626-PAN.db --target-data-table layers`  
------
+
+
 ## 091225: Current anvi'o conda environment is `anvi'o-8.0` run via ROSETTA
 ### Path to conda environment:
 `/Users/Snacks/miniconda3_rosetta/envs/anvio-8.0`
