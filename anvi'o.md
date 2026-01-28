@@ -12,6 +12,13 @@
 `cd /Users/Snacks/Grad_School/Moran_Lab/Projects/Orbaceae/Anvio`
 
 ***
+## 012826: Adding additional genomes
+
+This may be a bad idea buuuut I am making a new working dir. containing some additional non-Orbaceae insect-associated genomes. Re ran the contigs workflow with all relevant reformatting steps. This new directory's path:  
+`cd /Users/Snacks/Grad_School/Moran_Lab/Projects/Orbaceae/Anvio_insect_endosym`  
+
+Hopefully I can merge the databases somehow down the line? Will see how this goes... if things look interesting I will probably *set up the working directory again with ALL of the genomes intended for inclusion from the top*.  
+
 
 ## 012326: Pangenomics attempt
 
