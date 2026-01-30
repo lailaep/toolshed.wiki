@@ -1,4 +1,5 @@
-## Initialize Rosetta/bash Anvio:
+# INITIALIZE ANVIO 
+Here is the correct way to initialize Rosetta/bash Anvio:
 1. Open Terminal; default should be zsh but we want bash
 2. Run:
 `exec bash`
@@ -12,7 +13,7 @@
 `cd /Users/Snacks/Grad_School/Moran_Lab/Projects/Orbaceae/Genomics/ANVIO/ORBALES_ALL`
 
 ***
-## LOG  
+# LOG  
 Keeping track of various things I've done to set up anvi'o; if you run into any issues, worth digging around in here!  
 
 ### 013026: RESET: ORBALES_ALL wd  
