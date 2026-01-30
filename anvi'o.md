@@ -77,7 +77,6 @@ Path to conda environment:
 Look into?
 * [anvi-setup-user-modules](https://anvio.org/help/main/programs/anvi-setup-user-modules)
  
-
 ## DATABASE_SETUP 
 Workflow: [The anvi'o contigs workflow](https://anvio.org/help/main/workflows/contigs)  
 Current database is stored at `/Users/Snacks/Grad_School/Moran_Lab/Projects/Orbaceae/Anvio`  
@@ -94,11 +93,8 @@ Current database is stored at `/Users/Snacks/Grad_School/Moran_Lab/Projects/Orba
 7. Ran `anvi-run-workflow -w contigs \
                   -c config-contigs-default.json`  
 **Ran into a few issues here with non-ACGTN letters and other things detected in some contigs, had to do some manual reformatting... bleh
-8.
-
-
-
-## ANVIO SETUP [OLDER]  
+***
+# ANVIO SETUP [OLDER; KEEPING FOR POSTERITY]  
 
 Older anvi'o conda environment was `anvi'o-8.0`  [deleted; ARM/osx-64 issues]
 Date: 071625  
