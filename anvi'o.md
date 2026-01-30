@@ -1,4 +1,4 @@
-## Here is the correct way to initialize the correct bash/conda version:
+## Initialize Rosetta/bash Anvio:
 1. Open Terminal; default should be zsh but we want bash
 2. Run:
 `exec bash`
@@ -8,19 +8,20 @@
 `conda activate anvio-8.0`  
 **Note:** If type conda does not say “conda is a function”, run:  
 `source ~/miniconda3_rosetta/etc/profile.d/conda.sh`
-5. Navigate to working directory:
-`cd /Users/Snacks/Grad_School/Moran_Lab/Projects/Orbaceae/Anvio`
+5. Navigate to (current) working directory:
+`cd /Users/Snacks/Grad_School/Moran_Lab/Projects/Orbaceae/Genomics/ANVIO/ORBALES_ALL`
 
 ***
-## 012826: Adding additional genomes
+## LOG  
+Keeping track of various things I've done to set up anvi'o; if you run into any issues, worth digging around in here!  
 
-This may be a bad idea buuuut I am making a new working dir. containing some additional non-Orbaceae insect-associated genomes. Re ran the contigs workflow with all relevant reformatting steps. This new directory's path:  
-`cd /Users/Snacks/Grad_School/Moran_Lab/Projects/Orbaceae/Anvio_insect_endosym`  
+### 013026: RESET: ORBALES_ALL wd  
+Ok, my last db totally left one of the major genomes I need out, and I want to add some non-Orbales to anvi'o anyway. I am not pasting the exact code (see examples below), but the steps I have completed thus far:
 
-Hopefully I can merge the databases somehow down the line? Will see how this goes... if things look interesting I will probably *set up the working directory again with ALL of the genomes intended for inclusion from the top*.  
+1. Reformatted fastas/fixed filepaths in the .json file
+2. Ran contigs wf
 
-
-## 012326: Pangenomics attempt
+### 012326: Pangenomics attempt
 
 First attempt at running `anvi-self-test suite pangenomics` failed...  
 Error log:
@@ -57,11 +58,11 @@ Adding information related to the type of host each strain was isolated from:
 `anvi-import-misc-data ../host-groups.txt -p orbaceae_pan_blastp_012626-PAN.db --target-data-table layers`  
 
 
-## 091225: Current anvi'o conda environment is `anvi'o-8.0` run via ROSETTA
-### Path to conda environment:
+### 091225: Current anvi'o conda environment is `anvi'o-8.0` run via ROSETTA  
+Path to conda environment:
 `/Users/Snacks/miniconda3_rosetta/envs/anvio-8.0`
 
-### Resources I have set up:  
+### RESOURCES_RAN:  
 * [anvi-setup-scg-taxonomy](https://anvio.org/help/main/programs/anvi-setup-scg-taxonomy)  
 * [anvi-setup-ncbi-cogs](https://anvio.org/help/main/programs/anvi-setup-ncbi-cogs)  
 * [anvi-setup-kegg-data](https://anvio.org/help/main/programs/anvi-setup-kegg-data), which interacts with [anvi-estimate-metabolism](https://anvio.org/help/main/programs/anvi-estimate-metabolism) and [anvi-reaction-network](https://anvio.org/help/main/programs/anvi-reaction-network)  **Took about an hour to finish**
@@ -70,9 +71,9 @@ Adding information related to the type of host each strain was isolated from:
 * [anvi-setup-pdb-database](https://anvio.org/help/main/programs/anvi-setup-pdb-database) *THIS TAKES LIKE 15 HOURS*
 * anvi-setup-interacdome  
 * anvi-setup-modelseed-database
-* [anvi-setup-trna-taxonomy](https://anvio.org/help/main/programs/anvi-setup-trna-taxonomy)
-
-### Look into?
+* [anvi-setup-trna-taxonomy](https://anvio.org/help/main/programs/anvi-setup-trna-taxonomy)  
+  
+Look into?
 * [anvi-setup-user-modules](https://anvio.org/help/main/programs/anvi-setup-user-modules)
  
 
