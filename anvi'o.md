@@ -77,7 +77,7 @@ Look into?
 * [anvi-setup-user-modules](https://anvio.org/help/main/programs/anvi-setup-user-modules)
  
 
-### I want to set up a new database.  
+## DATABASE_SETUP 
 Workflow: [The anvi'o contigs workflow](https://anvio.org/help/main/workflows/contigs)  
 Current database is stored at `/Users/Snacks/Grad_School/Moran_Lab/Projects/Orbaceae/Anvio`  
 1. Ran `anvi-run-workflow -w contigs \
@@ -97,32 +97,30 @@ Current database is stored at `/Users/Snacks/Grad_School/Moran_Lab/Projects/Orba
 
 
 
-## 071625: Older anvi'o conda environment was `anvi'o-8.0`  [deleted; ARM/osx-64 issues]
+## ANVIO SETUP [OLDER]  
 
+Older anvi'o conda environment was `anvi'o-8.0`  [deleted; ARM/osx-64 issues]
+Date: 071625  
 `anvi-self-test --suite mini` worked OK  
 `anvi-self-test --suite pangenomics` worked OK  
 
-### Resources I have set up:  
+### RESOURCES_RUN  
 [anvi-setup-scg-taxonomy](https://anvio.org/help/main/programs/anvi-setup-scg-taxonomy)  
 [anvi-setup-ncbi-cogs](https://anvio.org/help/main/programs/anvi-setup-ncbi-cogs)  
 [anvi-setup-kegg-data](https://anvio.org/help/main/programs/anvi-setup-kegg-data), which interacts with [anvi-estimate-metabolism](https://anvio.org/help/main/programs/anvi-estimate-metabolism) and [anvi-reaction-network](https://anvio.org/help/main/programs/anvi-reaction-network)  
 [anvi-setup-cazymes](https://anvio.org/help/main/programs/anvi-setup-cazymes)  
   
-### I want to set up a new database.  
+### DATABASE_SETUP
 Workflow: [The anvi'o contigs workflow](https://anvio.org/help/main/workflows/contigs)  
 Current database is stored at `/Users/Snacks/Grad_School/Moran_Lab/Projects/Orbaceae/Anvio`  
 1. Ran `anvi-run-workflow -w contigs \
                   --get-default-config config-contigs-default.json`
 2. Made .txt file containing name and path columns directing to each assembly stored in anvio_assemblies using custom script make_fasta_path_file.py  
 3. Need to reformat the fasta files because they have funky stuff sometimes, so wrote custom bash script using `[anvi-script-reformat-fasta](https://anvio.org/help/main/programs/anvi-script-reformat-fasta/)`
-
-
-
-
-3. Tried running `anvi-run-workflow -w contigs \
+4. Tried running `anvi-run-workflow -w contigs \
                   -c config-contigs.json \
                   --save-workflow-graph`  
 ---> ERROR: `AttributeError: module 'pulp' has no attribute 'list_solvers'. Did you mean: 'listSolvers'?` this is likely due to pulp having been updated; it was 2.8.0 in my current environment, so I ran `pip uninstall pulp` and then `pip install pulp==2.7.0` as suggested [here](https://github.com/zreitz/multismash/issues/15#issuecomment-1961828023); seems to have resolved the error!  
-4. Ran `anvi-run-workflow -w contigs \
+5. Ran `anvi-run-workflow -w contigs \
                   -c config-contigs.json`  
 Run finished successfully.
