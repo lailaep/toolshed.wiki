@@ -24,8 +24,8 @@ Backtracking to make sure the contigs-dbs are in better shape so I don't keep ha
 * I need to run pfams... this is *NOT* a part of the default contigs database, so next time add that into the .json file (if possible)...
 Ran: `for f in *.db; do anvi-run-pfams -c $f --num-threads 4; done`
 
-* Double check things like run-trna run-cazymes etc.
-
+* Did `anvi-run-cazymes` on contigs dbs using similar format as pfams (fast)
+* Running anvi-setup-pdb-database [add to list in setup section below once done!]
 * Remake genomes-storage dbs and pangenome...
   
 ### 013026: RESET: ORBALES_ALL wd  
