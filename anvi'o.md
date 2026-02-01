@@ -28,7 +28,9 @@ this situation. But you will very likely not be able to see a hierarchical
 dendrogram in the resulting display even if everything goes alright.. In some
 cases using a parameter like `--min-occurrence 2`, which would reduce the number
 of gene clusters by removing singletons that appear in only one genome can help
-solve this issue and make your pangenome great again."
+solve this issue and make your pangenome great again."  
+
+* I need to run pfams and maybe remake the pangenome??? ugh.
 
   
 ### 013026: RESET: ORBALES_ALL wd  
