@@ -16,6 +16,22 @@ Here is the correct way to initialize Rosetta/bash Anvio:
 # LOG  
 Keeping track of various things I've done to set up anvi'o; if you run into any issues, worth digging around in here!  
 
+### 020126: Playing with Pan
+
+Wanted to document this warning, which I may take into consideration...
+`WARNING
+==============================================================
+This pangenome (which you gracefully named as 'ALLINSECTSYM_pan') does not seem
+to have any hierarchical clustering of gene clusters it contains. Maybe you
+skipped the clustering step, maybe anvi'o skipped it on your behalf because you
+had too many gene clusters or something. Anvi'o will do its best to recover from
+this situation. But you will very likely not be able to see a hierarchical
+dendrogram in the resulting display even if everything goes alright.. In some
+cases using a parameter like `--min-occurrence 2`, which would reduce the number
+of gene clusters by removing singletons that appear in only one genome can help
+solve this issue and make your pangenome great again.`
+
+  
 ### 013026: RESET: ORBALES_ALL wd  
 Ok, my last db totally left one of the major genomes I need out, and I want to add some non-Orbales to anvi'o anyway. I am not pasting the exact code (see examples below), but the steps I have completed thus far:
 
