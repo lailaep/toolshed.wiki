@@ -18,20 +18,15 @@ Keeping track of various things I've done to set up anvi'o; if you run into any 
 
 ### 020126: Playing with Pan
 
-Wanted to document this warning, which I may take into consideration...
-"WARNING
-This pangenome (which you gracefully named as 'ALLINSECTSYM_pan') does not seem
-to have any hierarchical clustering of gene clusters it contains. Maybe you
-skipped the clustering step, maybe anvi'o skipped it on your behalf because you
-had too many gene clusters or something. Anvi'o will do its best to recover from
-this situation. But you will very likely not be able to see a hierarchical
-dendrogram in the resulting display even if everything goes alright.. In some
-cases using a parameter like `--min-occurrence 2`, which would reduce the number
-of gene clusters by removing singletons that appear in only one genome can help
-solve this issue and make your pangenome great again."  
+When setting up a pangenome, a parameter like `--min-occurrence 2`, would remove singleton gene clusters and clean things up in the pan--for future ref.
 
-* I need to run pfams and maybe remake the pangenome??? ugh.
+Backtracking to make sure the contigs-dbs are in better shape so I don't keep having to redo stuff...
+* I need to run pfams... this is *NOT* a part of the default contigs database, so next time add that into the .json file (if possible)...
+Ran: `for f in *.db; do anvi-run-pfams -c $f --num-threads 4; done`
 
+* Double check things like run-trna run-cazymes etc.
+
+* Remake genomes-storage dbs and pangenome...
   
 ### 013026: RESET: ORBALES_ALL wd  
 Ok, my last db totally left one of the major genomes I need out, and I want to add some non-Orbales to anvi'o anyway. I am not pasting the exact code (see examples below), but the steps I have completed thus far:
