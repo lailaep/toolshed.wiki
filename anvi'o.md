@@ -23,9 +23,7 @@ When setting up a pangenome, a parameter like `--min-occurrence 2`, would remove
 Backtracking to make sure the contigs-dbs are in better shape so I don't keep having to redo stuff...
 * I need to run pfams... this is *NOT* a part of the default contigs database, so next time add that into the .json file (if possible)...
 Ran: `for f in *.db; do anvi-run-pfams -c $f --num-threads 4; done`
-
 * Did `anvi-run-cazymes` on contigs dbs using similar format as pfams (fast)
-* Running anvi-setup-pdb-database [add to list in setup section below once done!]
 * Remake genomes-storage dbs and pangenome...
   
 ### 013026: RESET: ORBALES_ALL wd  
