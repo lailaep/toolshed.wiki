@@ -16,6 +16,13 @@ Here is the correct way to initialize Rosetta/bash Anvio:
 # LOG  
 Keeping track of various things I've done to set up anvi'o; if you run into any issues, worth digging around in here!  
 
+### 050826: did I screw up
+Accidentally clicked on an executable and this ran a sec before I canceled; hopefully no issues but noting in case.
+`Last login: Mon Apr  6 16:27:49 on ttys008
+/Users/Snacks/miniconda3_rosetta/envs/anvio-8.0/bin/anvi-gen-contigs-database ; exit;
+^C
+Snacks@wireless-10-155-241-216 ~ % 
+`  
 ### 020126: Playing with Pan
 
 When setting up a pangenome, a parameter like `--min-occurrence 2`, would remove singleton gene clusters and clean things up in the pan--for future ref.
