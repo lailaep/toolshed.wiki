@@ -89,7 +89,7 @@ Look into?
  
 ## DATABASE_SETUP 
 Workflow: [The anvi'o contigs workflow](https://anvio.org/help/main/workflows/contigs)  
-Current database is stored at `/Users/Snacks/Grad_School/Moran_Lab/Projects/Orbaceae/Anvio`  
+Current database is stored at `/Users/Snacks/Grad_School/Moran_Lab/Projects/Orbaceae/Genomics/ANVIO/ORBALES_ALL`  
 1. Ran `anvi-run-workflow -w contigs \
                   --get-default-config config-contigs-default.json`
 2. Made .txt file containing name and path columns directing to each assembly stored in anvio_assemblies using custom script make_fasta_path_file.py  
